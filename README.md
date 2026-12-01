@@ -111,3 +111,9 @@ Key insights:
 ## Conclusion
 
 This project demonstrates how data cleaning, exploratory analysis, and interactive visualization can be combined to understand loan default patterns and borrower risk factors. It showcases practical skills in Python, data analysis, Power BI, DAX, and dashboard development.
+
+---
+
+**Author:** Sanika Parate 
+
+[Linkedin](https://www.linkedin.com/in/sanika-parate-665b6130a/)
